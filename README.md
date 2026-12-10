@@ -7,6 +7,9 @@
 
 # 嗨，我是 joijndysq！ 👋   Hi, I'm joijndysq! 👋
 
+[![GitHub followers](https://img.shields.io/github/followers/joijndysq?style=for-the-badge&logo=github&label=Followers)](https://github.com/joijndysq)
+![Profile views](https://komarev.com/ghpvc/?username=joijndysq&style=for-the-badge&color=blue)
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Robotics+Engineer+%F0%9F%A4%96;Computer+Vision+Algorithm+Developer+%F0%9F%91%81%EF%B8%8F;C%2FC%2B%2B+%7C+Python+%7C+ROS1%2FROS2+%7C+PyTorch" alt="Typing SVG" />
 
 </div>
@@ -85,6 +88,8 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joijndysq&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=joijndysq&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joijndysq&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
