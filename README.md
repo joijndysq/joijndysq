@@ -90,6 +90,26 @@
 
 ---
 
+## 🔥 GitHub Roast 评分
+
+<div align="center">
+
+<a href="https://ghfind.com/u/joijndysq?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/joijndysq?theme=dark" />
+    <img src="https://ghfind.com/api/card/mini/joijndysq?theme=light" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
+
+<br />
+
+[![GitHub Roast 评分徽章](https://ghfind.com/api/badge/joijndysq?lang=zh)](https://ghfind.com/u/joijndysq?ref=badge)
+[![GitHub Roast 评分徽章](https://ghfind.com/api/badge/joijndysq)](https://ghfind.com/u/joijndysq?ref=badge)
+
+</div>
+
+---
+
 ## 📫 联系我 & Contact
 
 <div align="center">
